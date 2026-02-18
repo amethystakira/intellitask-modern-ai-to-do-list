@@ -1,0 +1,5 @@
+{
+  "name": "IntelliTask - Modern AI To-Do List",
+  "description": "A high-performance, aesthetically pleasing To-Do application built with React, Tailwind CSS, and powered by Gemini for smart task refinement.",
+  "requestFramePermissions": []
+}
